@@ -40,22 +40,8 @@ This project demonstrates how a Java backend interacts with a simple HTML-based 
 
 ---
 ## 📂 Project Structure
+![Calculation Result](screenshots/structure.png)
 
-CalculatorApp
-├── src
-│ ├── main
-│ │ ├── java
-│ │ │ └── com.example.calculator
-│ │ │ ├── CalculatorApplication.java
-│ │ │ └── CalculatorController.java
-│ │ └── resources
-│ │ ├── templates
-│ │ └── static
-├── screenshots
-│ ├── home.png
-│ └── result.png
-├── pom.xml
-└── README.md
 
 
 ---
